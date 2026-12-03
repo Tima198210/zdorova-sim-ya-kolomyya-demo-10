@@ -42,6 +42,7 @@
 .demo-reviews.has-quotes .demo-rating-stack { display: grid; }
 .demo-reviews .review-card { overflow-wrap: anywhere; }
 .review-map-action { margin-top: 12px; }
+.demo-edit-note { margin: 14px 0 0; color: var(--sub); font-size: .86rem; }
 .visit-cost {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 14px 22px; margin-top: 18px; padding: clamp(16px, 3vw, 24px);
